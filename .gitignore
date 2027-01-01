@@ -1,0 +1,35 @@
+# --- Fontes de provas baixadas (licença/integridade não verificadas: NÃO publicar) ---
+*.pdf
+*.zip
+Fuvest/
+bluex_dataset/
+enem-api-main/
+
+# --- Banco local e dados do protótipo ---
+prototipo/dados/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- Android / Gradle ---
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# --- Sistema / editores ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

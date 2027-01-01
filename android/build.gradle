@@ -1,0 +1,4 @@
+// Versões PROVISÓRIAS. Exigem Android SDK e Gradle (não instalados nesta máquina).
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

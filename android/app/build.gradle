@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.estudos.prototipo'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'br.estudos.prototipo'
+        minSdk 26          // ícone adaptativo; Android 8.0+ (provisório)
+        targetSdk 34
+        versionCode 1
+        versionName '0.1-prototipo'
+
+        // PROTÓTIPO: servidor local alcançado via "adb reverse tcp:8765 tcp:8765".
+        // Para outro endereço: ./gradlew assembleDebug -PservidorUrl=https://exemplo
+        def url = project.findProperty('servidorUrl') ?: 'http://127.0.0.1:8765/'
+        buildConfigField 'String', 'SERVIDOR_URL', "\"${url}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Assinatura de release NÃO configurada (nenhuma credencial criada).
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

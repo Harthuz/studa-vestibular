@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Studa — Protótipo</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <div class="faixa-prototipo" role="note">
+    PROTÓTIPO LOCAL · IA simulada · sem servidor remoto · dados só nesta máquina
+  </div>
+  <header class="topo" id="topo" hidden>
+    <strong class="marca">Studa</strong>
+    <button class="usuario-atual" id="usuario-atual" type="button" title="Trocar usuário"></button>
+  </header>
+  <nav class="abas" id="abas" hidden aria-label="Seções">
+    <a href="#/inicio" data-rota="inicio">Início</a>
+    <a href="#/estudar" data-rota="estudar">Estudar</a>
+    <a href="#/revisar" data-rota="revisar">Revisar</a>
+    <a href="#/flashcards" data-rota="flashcards">Flashcards</a>
+    <a href="#/redacao" data-rota="redacao">Redação</a>
+    <a href="#/simulados" data-rota="simulados">Simulados</a>
+    <a href="#/calendario" data-rota="calendario">Calendário</a>
+    <a href="#/metricas" data-rota="metricas">Métricas</a>
+    <a href="#/semanal" data-rota="semanal">Semanal</a>
+    <a href="#/ajustes" data-rota="ajustes">Ajustes</a>
+  </nav>
+  <main id="conteudo" class="conteudo" tabindex="-1"></main>
+  <div id="aviso-toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="/seguro.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
